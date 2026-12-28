@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สมัครงานวิ่งของทีม</title>
+<meta name="description" content="ดูรายการวิ่งของทีม เลือกระยะ และส่งข้อมูลสมัคร">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='5' width='28' height='22' rx='3' fill='%231b46c8'/><circle cx='7' cy='10' r='1.6' fill='white'/><circle cx='25' cy='10' r='1.6' fill='white'/><path d='M9 20h14' stroke='%23e4f13d' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" id="brand"></a>
+  <nav aria-label="เมนูหลัก">
+    <a href="#/">รายการวิ่ง</a>
+    <a href="#/mine">ใบสมัครของฉัน</a>
+    <a href="#/admin">ผู้ดูแล</a>
+  </nav>
+</header>
+<div id="demo" class="demo" hidden>โหมดทดลอง: ข้อมูลเก็บอยู่ในเบราว์เซอร์นี้เท่านั้น คนอื่นในทีมจะไม่เห็น อย่าเพิ่งกรอกข้อมูลจริง (รหัสผู้ดูแลสำหรับทดลอง: demo)</div>
+<main id="app" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="server/Code.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
